@@ -40,3 +40,13 @@ Esperado: foto correspondente a cada produto
 Obtido: a mesma imagem em todos
 
 
+
+## Evidências
+
+| Bug | Print |
+|---|---|
+| BUG01 | ![BUG01](evidencias/BUG01-last-name-no-first-name.png) |
+| BUG02 | ![BUG02](evidencias/BUG02-finish-nao-conclui.png) |
+| BUG03 | ![BUG03](evidencias/BUG03-ordenacao-preco.png) |
+| BUG04 | ![BUG04](evidencias/BUG04-produto-errado.png) |
+| BUG05 | ![BUG05](evidencias/BUG05-imagens-iguais.png) |
